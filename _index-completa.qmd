@@ -1,0 +1,17 @@
+---
+pagetitle: "Juan Cibantos"
+listing:
+  contents: secciones.yml
+  type: grid
+  grid-columns: 2
+  fields: [title, description]
+---
+
+![](img/curvas-de-nivel-claro.svg){.jc-franja .jc-solo-claro fig-alt="Curvas de nivel"}
+![](img/curvas-de-nivel-oscuro.svg){.jc-franja .jc-solo-oscuro fig-alt="Curvas de nivel"}
+
+<h1 class="jc-nombre">Juan Cibantos</h1>
+
+[Analista de datos · Gestión de proyectos]{.jc-bajada}
+
+Analista de datos con más de 5 años resolviendo problemas de gestión pública y de mercado con SQL, R y análisis geoespacial. Coordino equipos y traduzco pedidos de áreas no técnicas en flujos de datos, modelos y reportes que se usan para decidir. Docente de programación en la UBA desde 2021.

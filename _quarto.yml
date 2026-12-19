@@ -5,7 +5,7 @@ project:
   # notas .md) queda en el repo sin renderizarse hasta que se borre o se mueva.
   render:
     - index.qmd
-    - cv.qmd
+    # - cv.qmd  # en construcción
   resources:
     - CNAME
     - "files/*.pdf"
@@ -20,11 +20,13 @@ website:
   title: "Juan Cib"
   site-url: "https://juancib.ar"
   navbar:
-    left:
-      - href: https://blog.juancib.ar
-        text: Blog
-      - href: cv.qmd
-        text: CV
+    title: "Juan Cib"
+    # En construcción: descomentar para volver a mostrar los links
+    # left:
+    #   - href: https://blog.juancib.ar
+    #     text: Blog
+    #   - href: cv.qmd
+    #     text: CV
   page-footer:
     center: |
       [Mail](mailto:jpcibantos@gmail.com) ·
@@ -36,7 +38,7 @@ website:
 format:
   html:
     theme:
-      light: [cosmo, brand, papel.scss]
       dark: [cosmo, brand, noche.scss]
+      light: [cosmo, brand, papel.scss]
     css: styles.css
     toc: false
