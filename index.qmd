@@ -6,3 +6,6 @@ pagetitle: "Juan Cibantos"
 ![](img/curvas-de-nivel-oscuro.svg){.jc-franja .jc-solo-oscuro fig-alt="Curvas de nivel"}
 
 <h1 class="jc-nombre">Juan Cibantos</h1>
+
+[Sitio en construcción]{.jc-bajada}
+![](files/sims-build.gif){fig-alt="Animación de casa de los sims en construcción" width=480 fig-align="center"}
