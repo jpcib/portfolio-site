@@ -238,3 +238,20 @@ body.quarto-dark {
 body.quarto-dark .jc-solo-claro, body:not(.quarto-dark) .jc-solo-oscuro { display: none !important; }
 body.quarto-dark .navbar .navbar-title { color: var(--tinta) !important; }
 body.quarto-dark .quarto-color-scheme-toggle .bi::before { filter: none; }
+
+/* ============================================================
+   Portada con curvas de nivel a pantalla completa
+   (se activa con `body-classes: jc-fondo-curvas` en el .qmd)
+   ============================================================ */
+body.jc-fondo-curvas { isolation: isolate; }
+body.jc-fondo-curvas::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: url("img/curvas-de-nivel-24-claro.svg") center / cover no-repeat;
+  opacity: .45;
+  /* Atenúa las curvas en el centro para que se lea el texto */
+  -webkit-mask-image: radial-gradient(ellipse at center, rgb(0 0 0 / .25) 15%, #000 75%);
+  mask-image: radial-gradient(ellipse at center, rgb(0 0 0 / .25) 15%, #000 75%);
+}
+body.jc-fondo-curvas.quarto-dark::before { background-image: url("img/curvas-de-nivel-24-oscuro.svg"); opacity: .35; }
+body.jc-fondo-curvas .navbar { background: transparent !important; border-bottom-color: transparent; }
+body.jc-fondo-curvas .nav-footer { background: transparent; border-top-color: transparent; }

@@ -9,6 +9,7 @@ project:
   resources:
     - CNAME
     - "files/*.pdf"
+    - "img/curvas-de-nivel-*.svg"  # fondo de la portada (styles.css)
 
 lang: es
 
