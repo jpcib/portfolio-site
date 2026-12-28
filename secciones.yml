@@ -4,9 +4,10 @@
   description: "Análisis de datos, R y geografía, con el proceso a la vista. Incluye la serie #SobrePensar."
   path: https://blog.juancib.ar
 
-- title: CV
-  description: "Experiencia, herramientas y formación. Versión web y PDF."
-  path: cv.html
+# En construcción: descomentar junto con cv.qmd en _quarto.yml (render y navbar)
+# - title: CV
+#   description: "Experiencia, herramientas y formación. Versión web y PDF."
+#   path: cv.html
 
 - title: Publicaciones
   description: "Trabajos de investigación sobre economía, gobierno abierto y estadísticas de seguridad."
