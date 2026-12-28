@@ -1,0 +1,16 @@
+---
+title: "Publicaciones"
+description: "Trabajos de investigación académicos."
+---
+
+1. **Quiebras corporativas y acumulación de capital financiero en Estados Unidos: análisis de los ciclos 2008-2010 y 2023-2024** (2025). *Trabajo de investigación, Economía*. [PDF](files/quiebras-eeuu.pdf)
+
+    Compara dos picos de quiebras corporativas en Estados Unidos y los lee junto con la deuda, la inversión y las fusiones y adquisiciones. Propone que las quiebras funcionan como un mecanismo de reordenamiento del capital, más que como fracasos aislados de empresas.
+
+2. **Laboratorio de Gobierno para la innovación pública de Bahía Blanca: aproximaciones al ecosistema de Gobierno Abierto y la experimentación como paradigma de gestión** (2020). *Trabajo final, Gobierno Local, cátedra Bouzada*. [PDF](files/gobierno-abierto-bahia-blanca.pdf)
+
+    Reconstruye las normas y políticas de gobierno abierto del municipio desde 2006 y ubica en ese recorrido la creación de su laboratorio de innovación pública, Lab.Bahía.
+
+3. **Estadísticas y seguridad: consideraciones sobre el rol de las estadísticas y la política de seguridad reciente** (2019). *Gestión de la Seguridad Pública, Facultad de Ciencias Sociales, UBA*. [PDF](files/estadisticas-seguridad.pdf)
+
+    Analiza la interrupción de las estadísticas criminales oficiales en Argentina entre 2009 y 2015, su recuperación hasta 2018 y los problemas de producir esos datos: subregistro, categorías cambiantes y falta de coordinación entre organismos.

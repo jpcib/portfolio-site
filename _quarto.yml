@@ -1,10 +1,11 @@
 project:
   type: website
   output-dir: _site
-  # La portada solo publica estas páginas. Lo demás (proyectos/, publicaciones.qmd,
-  # notas .md) queda en el repo sin renderizarse hasta que se borre o se mueva.
+  # La portada solo publica estas páginas. Lo demás (proyectos/, notas .md)
+  # queda en el repo sin renderizarse hasta que se borre o se mueva.
   render:
     - index.qmd
+    - publicaciones.qmd
     # - cv.qmd  # en construcción
   resources:
     - CNAME
@@ -22,12 +23,14 @@ website:
   site-url: "https://juancib.ar"
   navbar:
     title: "Juan Cib"
-    # En construcción: descomentar para volver a mostrar los links
-    # left:
-    #   - href: https://blog.juancib.ar
-    #     text: Blog
-    #   - href: cv.qmd
-    #     text: CV
+    left:
+      - href: https://blog.juancib.ar
+        text: Blog
+      - href: publicaciones.qmd
+        text: Publicaciones
+      # En construcción: descomentar para volver a mostrar el link
+      # - href: cv.qmd
+      #   text: CV
   page-footer:
     center: |
       [Mail](mailto:jpcibantos@gmail.com) ·

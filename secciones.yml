@@ -7,3 +7,7 @@
 - title: CV
   description: "Experiencia, herramientas y formación. Versión web y PDF."
   path: cv.html
+
+- title: Publicaciones
+  description: "Trabajos de investigación sobre economía, gobierno abierto y estadísticas de seguridad."
+  path: publicaciones.html
