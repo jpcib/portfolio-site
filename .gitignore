@@ -7,3 +7,5 @@
 proyectos/posts/*/data/
 
 # Los resultados de R sí se versionan: no ignorar _freeze/
+
+/misc
