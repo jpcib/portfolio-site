@@ -10,6 +10,7 @@ project:
   resources:
     - CNAME
     - "files/*.pdf"
+    - "fonts/*"  # Faustina (styles.css)
     - "img/curvas-de-nivel-*.svg"  # fondo del sitio (styles.css)
 
 lang: es
@@ -20,6 +21,7 @@ execute:
 
 website:
   title: "Juan Cib"
+  favicon: img/favicon.svg
   site-url: "https://juancib.ar"
   navbar:
     title: "Juan Cib"
@@ -38,7 +40,7 @@ website:
       [LinkedIn](https://www.linkedin.com/in/juan-cibantos/)
 
 # Look & feel: sistema de diseño juancib.ar (_brand.yml + styles.css).
-# Tema Papel por defecto; el botón de la barra cambia a Noche (noche.scss).
+# Tema Noche por defecto (el primero de la lista); el botón de la barra cambia a Papel.
 format:
   html:
     theme:

@@ -19,18 +19,12 @@ typography:
     - family: Archivo
       source: google
       weight: [400, 600, 700]
-    - family: Archivo Narrow
-      source: google
-      weight: [500, 600]
-    - family: Source Serif 4
-      source: google
-      weight: [400, 600]
-      style: [normal, italic]
+    # Faustina se sirve desde fonts/ (@font-face en styles.css)
     - family: JetBrains Mono
       source: google
       weight: [400, 500]
   base:
-    family: Source Serif 4
+    family: Faustina
     size: 18px
     line-height: 1.65
   headings:
