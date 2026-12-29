@@ -10,7 +10,7 @@ project:
   resources:
     - CNAME
     - "files/*.pdf"
-    - "img/curvas-de-nivel-*.svg"  # fondo de la portada (styles.css)
+    - "img/curvas-de-nivel-*.svg"  # fondo del sitio (styles.css)
 
 lang: es
 
@@ -45,4 +45,5 @@ format:
       dark: [cosmo, brand, noche.scss]
       light: [cosmo, brand, papel.scss]
     css: styles.css
+    body-classes: jc-fondo-curvas  # curvas de nivel de fondo en todas las páginas
     toc: false
