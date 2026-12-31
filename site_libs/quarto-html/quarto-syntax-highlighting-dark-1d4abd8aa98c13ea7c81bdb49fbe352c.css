@@ -34,7 +34,7 @@
 
 /* other quarto variables */
 :root {
-  --quarto-font-monospace: JetBrains Mono;
+  --quarto-font-monospace: "JetBrains Mono";
 }
 
 /* syntax highlight based on Pandoc's rules */
@@ -216,4 +216,4 @@ code span.wa {
   content: "</";
 }
 
-/*# sourceMappingURL=eb90a119dc057bc16a64cdf222f57cdd.css.map */
+/*# sourceMappingURL=fcd4ab57a916fe7614b56de66def6fc0.css.map */
