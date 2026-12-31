@@ -11,6 +11,8 @@ listing:
 
 [Analista de datos · Geo · Gestión de proyectos]{.jc-bajada .text-center}
 
-I would like to understand things better, but I don’t want to understand them perfectly.
+::: {style="text-align: center"}
+I would like to understand things better, but I don’t want to understand them perfectly. 
 
-- Douglas Hofstadter
+-Douglas Hofstadter
+:::
