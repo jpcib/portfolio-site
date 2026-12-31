@@ -9,6 +9,7 @@ listing:
 
 <h1 class="jc-nombre text-center">Juan Cibantos</h1>
 
-[Analista de datos · Gestión de proyectos]{.jc-bajada .text-center}
+[Analista de datos · Geo · Gestión de proyectos]{.jc-bajada .text-center}
 
-Analista de datos con más de 5 años resolviendo problemas de gestión pública y de mercado con SQL, R y análisis geoespacial. Coordino equipos y traduzco pedidos de áreas no técnicas en flujos de datos, modelos y reportes que se usan para decidir. Docente de programación en la UBA desde 2021.
+I would like to understand things better, but I don’t want to understand them perfectly.
+- Douglas Hofstadter

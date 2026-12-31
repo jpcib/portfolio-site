@@ -1,7 +1,7 @@
 # Tarjetas de la portada. Agregar una entrada por sección cuando esté en línea
 # (clases.juancib.ar, graficos.juancib.ar). Campo opcional: image.
 - title: Blog
-  description: "Análisis de datos, R y geografía, con el proceso a la vista. Incluye la serie #SobrePensar."
+  description: "Análisis de datos, R y geografía, con vista a la cocina."
   path: https://blog.juancib.ar
 
 # En construcción: descomentar junto con cv.qmd en _quarto.yml (render y navbar)
